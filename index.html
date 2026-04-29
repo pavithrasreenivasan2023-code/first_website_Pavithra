@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Class 10 Science – Board Exam Prep | PassSure</title>
+    <meta name="description"
+        content="Minimum learning material and previous year questions for Class 10 CBSE Science. Designed for late bloomers to pass board exams confidently." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700;800&display=swap"
+        rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        :root {
+            --bg: #0f0f1a;
+            --bg2: #14142a;
+            --card: #1a1a2e;
+            --card2: #20203c;
+            --border: #2a2a4a;
+            --text: #e8e8f0;
+            --text2: #9090b8;
+            --primary: #6c63ff;
+            --green: #43e97b;
+            --yellow: #ffd93d;
+            --red: #ff6584;
+            --kw-bg: rgba(255, 217, 61, .2);
+            --kw: ##ffd93d;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit
+        }
+
+        /* NAV */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 900;
+            height: 60px;
+            background: rgba(15, 15, 26, .9);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 1.5rem
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            font-size: 1.2rem;
+            background: linear-gradient(135deg, #6c63ff, #43e97b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .nav-tag {
+            font-size: .75rem;
+            color: var(--text2);
+            background: rgba(108, 99, 255, .15);
+            border: 1px solid rgba(108, 99, 255, .3);
+            border-radius: 50px;
+            padding: .25rem .8rem
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 5rem 1.5rem 3rem;
+            background: radial-gradient(ellipse at 30% 50%, rgba(108, 99, 255, .15) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 20%, rgba(67, 233, 123, .1) 0%, transparent 55%)
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: .4rem;
+            margin-bottom: 1.2rem;
+            background: rgba(255, 217, 61, .1);
+            border: 1px solid rgba(255, 217, 61, .3);
+            border-radius: 50px;
+            padding: .35rem 1rem;
+            font-size: .78rem;
+            font-weight: 600;
+            color: var(--yellow)
+        }
+
+        .hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 1rem
+        }
+
+        .hero h1 span {
+            background: linear-gradient(135deg, #6c63ff, #43e97b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .hero p {
+            color: var(--text2);
+            font-size: 1rem;
+            max-width: 520px;
+            line-height: 1.7;
+            margin-bottom: 2rem
+        }
+
+        .hero-btn {
+            background: linear-gradient(135deg, #6c63ff, #5a52d5);
+            color: #fff;
+            border: none;
+            padding: .85rem 2rem;
+            border-radius: 12px;
+            font-size: .95rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(108, 99, 255, .4);
+            transition: .2s
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(108, 99, 255, .55)
+        }
+
+        .stats {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2.5rem;
+            padding: 1.2rem 1.5rem;
+            background: rgba(255, 255, 255, .03);
+            border: 1px solid var(--border);
+            border-radius: 14px
+        }
+
+        .stat .n {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #6c63ff, #43e97b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .stat .l {
+            font-size: .75rem;
+            color: var(--text2);
+            margin-top: .15rem
+        }
+
+        /* CHAPTERS SECTION */
+        .section {
+            padding: 4rem 1.5rem;
+            max-width: 1100px;
+            margin: 0 auto
+        }
+
+        .sec-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.4rem, 3vw, 2rem);
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: .5rem
+        }
+
+        .sec-sub {
+            text-align: center;
+            color: var(--text2);
+            font-size: .9rem;
+            margin-bottom: 2.5rem
+        }
+
+        .chapters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.2rem
+        }
+
+        .ch-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 1.4rem;
+            cursor: pointer;
+            transition: .25s;
+            position: relative;
+            overflow: hidden
+        }
+
+        .ch-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--accent-color, #6c63ff)
+        }
+
+        .ch-card:hover {
+            transform: translateY(-4px);
+            background: var(--card2);
+            border-color: var(--accent-color, #6c63ff);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, .3)
+        }
+
+        .ch-num {
+            font-size: .72rem;
+            font-weight: 700;
+            color: var(--text2);
+            background: rgba(255, 255, 255, .07);
+            border-radius: 6px;
+            padding: .2rem .55rem;
+            display: inline-block;
+            margin-bottom: .7rem;
+            letter-spacing: .05em
+        }
+
+        .ch-card h3 {
+            font-size: .95rem;
+            font-weight: 700;
+            margin-bottom: .4rem
+        }
+
+        .ch-card p {
+            font-size: .8rem;
+            color: var(--text2);
+            line-height: 1.5
+        }
+
+        .ch-card .ch-tags {
+            display: flex;
+            gap: .4rem;
+            flex-wrap: wrap;
+            margin-top: .8rem
+        }
+
+        .tag {
+            font-size: .68rem;
+            padding: .18rem .55rem;
+            border-radius: 50px;
+            background: rgba(108, 99, 255, .1);
+            border: 1px solid rgba(108, 99, 255, .2);
+            color: var(--primary)
+        }
+
+        /* MODAL */
+        #modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+            background: rgba(0, 0, 0, .75);
+            backdrop-filter: blur(8px);
+            overflow-y: auto;
+            padding: 1.5rem 1rem
+        }
+
+        #modal.open {
+            display: block
+        }
+
+        .modal-box {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--bg2);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, .6)
+        }
+
+        .m-head {
+            padding: 1.5rem 2rem 1.2rem;
+            border-bottom: 1px solid var(--border);
+            background: var(--card);
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem
+        }
+
+        .m-head-left h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: .2rem
+        }
+
+        .m-head-left p {
+            font-size: .82rem;
+            color: var(--text2)
+        }
+
+        .m-close {
+            background: rgba(255, 255, 255, .07);
+            border: none;
+            color: var(--text);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: .2s;
+            flex-shrink: 0
+        }
+
+        .m-close:hover {
+            background: rgba(255, 101, 132, .2);
+            color: #ff6584
+        }
+
+        /* TABS */
+        .m-tabs {
+            display: flex;
+            gap: .4rem;
+            padding: .8rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+            background: var(--bg2)
+        }
+
+        .m-tab {
+            flex: 1;
+            padding: .6rem;
+            background: none;
+            border: none;
+            color: var(--text2);
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: .85rem;
+            font-weight: 600;
+            transition: .2s;
+            font-family: 'Inter', sans-serif
+        }
+
+        .m-tab.active {
+            background: var(--primary);
+            color: #fff
+        }
+
+        .m-tab:hover:not(.active) {
+            background: rgba(255, 255, 255, .06);
+            color: var(--text)
+        }
+
+        /* CONTENT PANELS */
+        .m-body {
+            padding: 1.5rem
+        }
+
+        .panel {
+            display: none
+        }
+
+        .panel.show {
+            display: block
+        }
+
+        /* LEARN */
+        .intro-box {
+            background: linear-gradient(135deg, rgba(108, 99, 255, .12), rgba(67, 233, 123, .07));
+            border: 1px solid rgba(108, 99, 255, .2);
+            border-radius: 12px;
+            padding: 1rem 1.3rem;
+            margin-bottom: 1.2rem;
+            font-size: .88rem;
+            color: var(--text2);
+            line-height: 1.7
+        }
+
+        .intro-box strong {
+            color: var(--text)
+        }
+
+        .points-list {
+            list-style: none;
+            margin-bottom: 1.2rem
+        }
+
+        .points-list li {
+            padding: .55rem 1rem .55rem 2.6rem;
+            margin-bottom: .45rem;
+            background: rgba(255, 255, 255, .03);
+            border-radius: 9px;
+            border: 1px solid var(--border);
+            font-size: .87rem;
+            line-height: 1.6;
+            position: relative
+        }
+
+        .points-list li::before {
+            content: '✓';
+            position: absolute;
+            left: .85rem;
+            color: var(--green);
+            font-weight: 700
+        }
+
+        .formula-box {
+            background: rgba(108, 99, 255, .09);
+            border: 1px solid rgba(108, 99, 255, .22);
+            border-radius: 11px;
+            padding: 1rem 1.3rem;
+            margin-bottom: 1rem
+        }
+
+        .formula-title {
+            font-size: .72rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: .07em;
+            margin-bottom: .6rem
+        }
+
+        .formula {
+            font-family: monospace;
+            font-size: .9rem;
+            background: rgba(0, 0, 0, .35);
+            padding: .4rem .9rem;
+            border-radius: 7px;
+            margin-bottom: .4rem;
+            color: #fff
+        }
+
+        .kw {
+            background: rgba(255, 217, 61, .2);
+            color: #ffd93d;
+            padding: .04em .28em;
+            border-radius: 3px;
+            font-weight: 600
+        }
+
+        .tip-box {
+            background: rgba(255, 217, 61, .07);
+            border: 1px solid rgba(255, 217, 61, .2);
+            border-radius: 11px;
+            padding: .9rem 1.2rem;
+            margin-top: 1rem
+        }
+
+        .tip-title {
+            font-size: .72rem;
+            font-weight: 700;
+            color: var(--yellow);
+            text-transform: uppercase;
+            letter-spacing: .06em;
+            margin-bottom: .5rem
+        }
+
+        .tip-box ul {
+            list-style: none
+        }
+
+        .tip-box ul li {
+            font-size: .83rem;
+            color: var(--text2);
+            padding: .2rem 0
+        }
+
+        .tip-box ul li::before {
+            content: '⚡ '
+        }
+
+        /* QUESTIONS */
+        .q-card {
+            background: var(--card2);
+            border: 1px solid var(--border);
+            border-radius: 13px;
+            padding: 1.1rem 1.3rem;
+            margin-bottom: 1rem;
+            transition: .2s
+        }
+
+        .q-card:hover {
+            border-color: rgba(108, 99, 255, .3)
+        }
+
+        .q-meta {
+            display: flex;
+            gap: .4rem;
+            flex-wrap: wrap;
+            margin-bottom: .65rem
+        }
+
+        .badge {
+            font-size: .7rem;
+            font-weight: 700;
+            padding: .18rem .6rem;
+            border-radius: 50px
+        }
+
+        .b-year {
+            background: rgba(67, 233, 123, .14);
+            color: #43e97b;
+            border: 1px solid rgba(67, 233, 123, .25)
+        }
+
+        .b-marks {
+            background: rgba(255, 101, 132, .14);
+            color: #ff6584;
+            border: 1px solid rgba(255, 101, 132, .25)
+        }
+
+        .b-type {
+            background: rgba(108, 99, 255, .14);
+            color: #6c63ff;
+            border: 1px solid rgba(108, 99, 255, .25)
+        }
+
+        .b-imp {
+            background: rgba(255, 217, 61, .14);
+            color: #ffd93d;
+            border: 1px solid rgba(255, 217, 61, .25)
+        }
+
+        .q-text {
+            font-size: .88rem;
+            line-height: 1.7;
+            margin-bottom: .7rem
+        }
+
+        .ans-btn {
+            background: none;
+            border: 1px solid var(--border);
+            color: var(--text2);
+            padding: .35rem .9rem;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: .78rem;
+            font-weight: 600;
+            transition: .2s;
+            font-family: 'Inter', sans-serif
+        }
+
+        .ans-btn:hover {
+            border-color: var(--green);
+            color: var(--green)
+        }
+
+        .ans-box {
+            display: none;
+            margin-top: .7rem;
+            background: rgba(67, 233, 123, .06);
+            border: 1px solid rgba(67, 233, 123, .2);
+            border-radius: 9px;
+            padding: .9rem 1.1rem;
+            font-size: .85rem;
+            line-height: 1.7
+        }
+
+        .ans-box.open {
+            display: block
+        }
+
+        .ans-lbl {
+            font-size: .7rem;
+            font-weight: 700;
+            color: var(--green);
+            text-transform: uppercase;
+            letter-spacing: .06em;
+            margin-bottom: .3rem
+        }
+
+        /* SCROLLBAR */
+        ::-webkit-scrollbar {
+            width: 5px
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--border);
+            border-radius: 5px
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            color: var(--text2);
+            font-size: .82rem
+        }
+
+        footer strong {
+            color: var(--primary)
+        }
+
+        @media(max-width:600px) {
+            .m-head {
+                padding: 1rem 1.2rem
+            }
+
+            .m-body {
+                padding: 1rem
+            }
+
+            .stats {
+                gap: 1.2rem
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="logo">🔬 Minimum learning material Science</div>
+        <span class="nav-tag">Class 10 CBSE 2025–26</span>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+        <div class="badge">🎯 Designed for Late Bloomers & Struggling Students</div>
+        <h1>Score Well in<br /><span>Class 10 Science</span><br />Board Exam</h1>
+        <p>Chapter-wise <strong>minimum learning material</strong> + previous year board questions. Simple. Clear.
+            Enough to pass — and more.</p>
+        <button class="hero-btn" onclick="document.getElementById('chapters').scrollIntoView({behavior:'smooth'})">
+            📚 Start Studying Now
+        </button>
+        <div class="stats">
+            <div class="stat">
+                <div class="n">13</div>
+                <div class="l">Chapters Covered</div>
+            </div>
+            <div class="stat">
+                <div class="n">100+</div>
+                <div class="l">Board Questions</div>
+            </div>
+            <div class="stat">
+                <div class="n">Free</div>
+                <div class="l">Always Free</div>
+            </div>
+            <div class="stat">
+                <div class="n">Simple</div>
+                <div class="l">Easy Language</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CHAPTERS -->
+    <section class="section" id="chapters">
+        <h2 class="sec-title">Choose a Chapter</h2>
+        <p class="sec-sub">Click any chapter to open minimum learning material + board exam questions</p>
+        <div class="chapters-grid" id="chGrid"></div>
+    </section>
+
+    <footer>
+        <p>Made with ❤️ for Class 10 students &nbsp;|&nbsp; <strong>PassSure</strong> &nbsp;|&nbsp; Based on
+            <strong>NCERT Class 10 Science</strong></p>
+    </footer>
+
+    <!-- MODAL -->
+    <div id="modal">
+        <div class="modal-box">
+            <div class="m-head">
+                <div class="m-head-left">
+                    <h2 id="m-title">Chapter Title</h2>
+                    <p id="m-sub">Class 10 Science – NCERT</p>
+                </div>
+                <button class="m-close" onclick="closeModal()">✕</button>
+            </div>
+            <div class="m-tabs">
+                <button class="m-tab active" id="tab-learn" onclick="switchTab('learn')">📖 Learn (Min.
+                    Material)</button>
+                <button class="m-tab" id="tab-q" onclick="switchTab('q')">📝 Board Questions</button>
+            </div>
+            <div class="m-body">
+                <div class="panel show" id="panel-learn"></div>
+                <div class="panel" id="panel-q"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="content.js"></script>
+    <script>
+        // Build chapter cards
+        const colors = ['#6c63ff', '#43e97b', '#ff6584', '#f7971e', '#4facfe', '#a18cd1', '#ffd93d', '#f64f59', '#43e97b', '#6c63ff', '#ff6584', '#f7971e', '#4facfe'];
+        document.getElementById('chGrid').innerHTML = CHAPTERS.map((ch, i) => `
+<div class="ch-card" style="--accent-color:${colors[i % colors.length]}" onclick="openChapter(${i})">
+  <div class="ch-num">CHAPTER ${ch.num}</div>
+  <h3>${ch.title}</h3>
+  <p>${ch.tagline}</p>
+  <div class="ch-tags">${ch.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
+</div>`).join('');
+
+        function openChapter(i) {
+            const ch = CHAPTERS[i];
+            document.getElementById('m-title').textContent = 'Ch ' + ch.num + ': ' + ch.title;
+            document.getElementById('m-sub').textContent = 'Class 10 Science – NCERT';
+            document.getElementById('panel-learn').innerHTML = buildLearn(ch);
+            document.getElementById('panel-q').innerHTML = buildQ(ch);
+            document.getElementById('modal').classList.add('open');
+            document.body.style.overflow = 'hidden';
+            switchTab('learn');
+        }
+        function closeModal() {
+            document.getElementById('modal').classList.remove('open');
+            document.body.style.overflow = '';
+        }
+        document.getElementById('modal').addEventListener('click', function (e) { if (e.target === this) closeModal() });
+
+        function switchTab(t) {
+            document.querySelectorAll('.m-tab').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.panel').forEach(p => p.classList.remove('show'));
+            if (t === 'learn') { document.getElementById('tab-learn').classList.add('active'); document.getElementById('panel-learn').classList.add('show'); }
+            else { document.getElementById('tab-q').classList.add('active'); document.getElementById('panel-q').classList.add('show'); }
+        }
+
+        function buildLearn(ch) {
+            let h = `<div class="intro-box">${ch.intro}</div>`;
+            h += `<ul class="points-list">${ch.points.map(p => `<li>${p}</li>`).join('')}</ul>`;
+            if (ch.formulas && ch.formulas.length) {
+                h += `<div class="formula-box"><div class="formula-title">📐 Key Formulas / Reactions</div>`;
+                ch.formulas.forEach(f => { h += `<div class="formula">${f}</div>` });
+                h += `</div>`;
+            }
+            if (ch.tips && ch.tips.length) {
+                h += `<div class="tip-box"><div class="tip-title">⚡ Exam Tips</div><ul>${ch.tips.map(t => `<li>${t}</li>`).join('')}</ul></div>`;
+            }
+            return h;
+        }
+
+        function buildQ(ch) {
+            return ch.questions.map((q, i) => `
+  <div class="q-card">
+    <div class="q-meta">
+      <span class="badge b-year">📅 ${q.year}</span>
+      <span class="badge b-marks">${q.marks} Mark${q.marks > 1 ? 's' : ''}</span>
+      <span class="badge b-type">${q.type}</span>
+      ${q.imp ? '<span class="badge b-imp">⭐ Most Important</span>' : ''}
+    </div>
+    <div class="q-text">${q.q}</div>
+    <button class="ans-btn" onclick="toggleAns(this)">Show Answer ▾</button>
+    <div class="ans-box"><div class="ans-lbl">✅ Answer</div>${q.a}</div>
+  </div>`).join('');
+        }
+
+        function toggleAns(btn) {
+            const box = btn.nextElementSibling;
+            box.classList.toggle('open');
+            btn.textContent = box.classList.contains('open') ? 'Hide Answer ▴' : 'Show Answer ▾';
+        }
+    </script>
+</body>
+
+</html>
